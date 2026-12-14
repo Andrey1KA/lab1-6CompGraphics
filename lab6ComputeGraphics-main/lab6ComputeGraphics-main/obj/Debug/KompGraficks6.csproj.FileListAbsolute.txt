@@ -1,0 +1,13 @@
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\bin\Debug\KompGraficks6.exe.config
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\bin\Debug\KompGraficks6.exe
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\bin\Debug\KompGraficks6.pdb
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\bin\Debug\OpenTK.Compatibility.dll
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\bin\Debug\OpenTK.dll
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\bin\Debug\OpenTK.GLControl.dll
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\obj\Debug\KompGraficks6.csproj.AssemblyReference.cache
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\obj\Debug\KompGraficks6.Form1.resources
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\obj\Debug\KompGraficks6.csproj.GenerateResource.cache
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\obj\Debug\KompGraficks6.csproj.CoreCompileInputs.cache
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\obj\Debug\KompGraf.AAAC3473.Up2Date
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\obj\Debug\KompGraficks6.exe
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab6ComputeGraphics-main\lab6ComputeGraphics-main\obj\Debug\KompGraficks6.pdb

@@ -1,0 +1,11 @@
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab3ComputeGraphics-main\lab3ComputeGraphics-main\bin\Debug\KompGraficks3.exe.config
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab3ComputeGraphics-main\lab3ComputeGraphics-main\bin\Debug\KompGraficks3.exe
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab3ComputeGraphics-main\lab3ComputeGraphics-main\bin\Debug\KompGraficks3.pdb
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab3ComputeGraphics-main\lab3ComputeGraphics-main\bin\Debug\NCalc.dll
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab3ComputeGraphics-main\lab3ComputeGraphics-main\obj\Debug\KompGraficks3.csproj.AssemblyReference.cache
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab3ComputeGraphics-main\lab3ComputeGraphics-main\obj\Debug\KompGraficks3.Form1.resources
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab3ComputeGraphics-main\lab3ComputeGraphics-main\obj\Debug\KompGraficks3.csproj.GenerateResource.cache
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab3ComputeGraphics-main\lab3ComputeGraphics-main\obj\Debug\KompGraficks3.csproj.CoreCompileInputs.cache
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab3ComputeGraphics-main\lab3ComputeGraphics-main\obj\Debug\KompGraf.AAAC340E.Up2Date
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab3ComputeGraphics-main\lab3ComputeGraphics-main\obj\Debug\KompGraficks3.exe
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab3ComputeGraphics-main\lab3ComputeGraphics-main\obj\Debug\KompGraficks3.pdb

@@ -1,0 +1,11 @@
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab2ComputeGraphics-main\lab2ComputeGraphics-main\obj\Debug\KompGraficks2.csproj.AssemblyReference.cache
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab2ComputeGraphics-main\lab2ComputeGraphics-main\obj\Debug\KompGraficks2.csproj.CoreCompileInputs.cache
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab2ComputeGraphics-main\lab2ComputeGraphics-main\bin\Debug\KompGraficks2.exe.config
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab2ComputeGraphics-main\lab2ComputeGraphics-main\bin\Debug\KompGraficks2.exe
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab2ComputeGraphics-main\lab2ComputeGraphics-main\bin\Debug\KompGraficks2.pdb
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab2ComputeGraphics-main\lab2ComputeGraphics-main\bin\Debug\OpenTK.Compatibility.dll
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab2ComputeGraphics-main\lab2ComputeGraphics-main\bin\Debug\OpenTK.dll
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab2ComputeGraphics-main\lab2ComputeGraphics-main\bin\Debug\OpenTK.GLControl.dll
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab2ComputeGraphics-main\lab2ComputeGraphics-main\obj\Debug\KompGraf.AAAC33EF.Up2Date
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab2ComputeGraphics-main\lab2ComputeGraphics-main\obj\Debug\KompGraficks2.exe
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab2ComputeGraphics-main\lab2ComputeGraphics-main\obj\Debug\KompGraficks2.pdb

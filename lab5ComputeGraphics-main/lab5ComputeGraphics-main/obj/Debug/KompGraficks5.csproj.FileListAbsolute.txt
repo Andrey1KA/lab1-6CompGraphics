@@ -1,0 +1,10 @@
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab5ComputeGraphics-main\lab5ComputeGraphics-main\bin\Debug\sample.png
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab5ComputeGraphics-main\lab5ComputeGraphics-main\bin\Debug\KompGraficks5.exe.config
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab5ComputeGraphics-main\lab5ComputeGraphics-main\bin\Debug\KompGraficks5.exe
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab5ComputeGraphics-main\lab5ComputeGraphics-main\bin\Debug\KompGraficks5.pdb
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab5ComputeGraphics-main\lab5ComputeGraphics-main\obj\Debug\KompGraficks5.csproj.AssemblyReference.cache
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab5ComputeGraphics-main\lab5ComputeGraphics-main\obj\Debug\KompGraficks5.Form1.resources
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab5ComputeGraphics-main\lab5ComputeGraphics-main\obj\Debug\KompGraficks5.csproj.GenerateResource.cache
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab5ComputeGraphics-main\lab5ComputeGraphics-main\obj\Debug\KompGraficks5.csproj.CoreCompileInputs.cache
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab5ComputeGraphics-main\lab5ComputeGraphics-main\obj\Debug\KompGraficks5.exe
+C:\Users\kamin.PC\OneDrive\Desktop\labsCompGraphics (2)\labsCompGraphics\labsCompGraphics\lab5ComputeGraphics-main\lab5ComputeGraphics-main\obj\Debug\KompGraficks5.pdb
